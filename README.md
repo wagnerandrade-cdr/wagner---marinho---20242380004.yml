@@ -8,7 +8,7 @@ avatar:
 occupations:
   - id: 20242380004
     type: student
-    course: Redes de computadores-jp  # curso-campus (formato unificado)
+    course: cstrc-jp  # curso-campus (formato unificado)
     isFinished: false  # true se já concluiu, false se ainda está cursando
 addresses:
   github: https://github.com/wagnerandrade-cdr

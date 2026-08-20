@@ -8,12 +8,12 @@ avatar:
 occupations:
   - id: 20242380004
     type: student
-    course: cstsi-jp  # curso-campus (formato unificado)
+    course: Redes de computadores-jp  # curso-campus (formato unificado)
     isFinished: false  # true se já concluiu, false se ainda está cursando
 addresses:
-  github: 
+  github: https://github.com/wagnerandrade-cdr
   linkedin: https://www.linkedin.com/in/wagner-marinho-de-andrade-filho-52097142b/
-  instagram: https://www.instagram.com/luizcrchaves/
-  bluesky: https://bsky.app/profile/luizcarloschaves.bsky.social
-  homepage: https://luizchaves.github.io
-  email: luiz.chaves@ifpb.edu.br
+  instagram: 
+  bluesky: 
+  homepage: https://github.com/wagnerandrade-cdr
+  email: wagner.andrade@academico.ifpb.edu.br
